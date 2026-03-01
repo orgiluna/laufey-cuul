@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laufey ✨ Dreamy World</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#ffe6f0,#fff0f5,#ffffff);
+    overflow-x:hidden;
+    color:#a64d79;
+}
+
+/* Floating Hearts */
+.heart{
+    position:fixed;
+    bottom:-50px;
+    font-size:20px;
+    animation:floatUp 8s linear infinite;
+    opacity:0.7;
+}
+@keyframes floatUp{
+    0%{transform:translateY(0) rotate(0); opacity:0;}
+    30%{opacity:1;}
+    100%{transform:translateY(-120vh) rotate(360deg); opacity:0;}
+}
+
+/* HEADER */
+header{
+    text-align:center;
+    padding:40px 20px;
+    position:relative;
+}
+
+header h1{
+    font-family:'Great Vibes',cursive;
+    font-size:70px;
+    color:#ff69b4;
+    text-shadow:0 0 20px rgba(255,105,180,0.5);
+}
+
+nav{
+    margin-top:20px;
+}
+
+nav a{
+    text-decoration:none;
+    margin:0 15px;
+    color:#d63384;
+    font-weight:600;
+    transition:0.3s;
+}
+nav a:hover{
+    color:#ff69b4;
+}
+
+/* MAIN CARD */
+.main-card{
+    width:90%;
+    max-width:1100px;
+    margin:40px auto;
+    background:rgba(255,255,255,0.6);
+    backdrop-filter:blur(20px);
+    border-radius:40px;
+    padding:50px;
+    box-shadow:0 25px 60px rgba(255,182,193,0.5);
+    transform-style:preserve-3d;
+    transition:0.5s;
+}
+
+.main-card:hover{
+    transform:rotateX(5deg) rotateY(5deg);
+}
+
+/* HERO */
+.hero{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    justify-content:space-between;
+    gap:40px;
+}
+
+.hero img{
+    width:350px;
+    border-radius:30px;
+    box-shadow:0 20px 40px rgba(255,105,180,0.4);
+}
+
+.hero-text{
+    max-width:500px;
+}
+
+.hero-text h2{
+    font-size:35px;
+    margin-bottom:15px;
+}
+
+.button{
+    display:inline-block;
+    padding:12px 30px;
+    background:#ffb6d9;
+    border-radius:50px;
+    text-decoration:none;
+    color:white;
+    font-weight:600;
+    margin-top:20px;
+    box-shadow:0 10px 20px rgba(255,105,180,0.4);
+    transition:0.3s;
+}
+.button:hover{
+    transform:scale(1.1);
+}
+
+/* ABOUT */
+.section{
+    margin-top:80px;
+}
+
+.section h2{
+    text-align:center;
+    font-family:'Great Vibes',cursive;
+    font-size:50px;
+    margin-bottom:40px;
+}
+
+.about{
+    display:flex;
+    flex-wrap:wrap;
+    gap:40px;
+    align-items:center;
+    justify-content:center;
+}
+
+.about img{
+    width:300px;
+    border-radius:20px;
+}
+
+/* ALBUM */
+.album-box{
+    display:flex;
+    flex-wrap:wrap;
+    gap:40px;
+    justify-content:center;
+}
+
+.album{
+    background:white;
+    padding:30px;
+    border-radius:30px;
+    width:280px;
+    text-align:center;
+    box-shadow:0 15px 40px rgba(255,182,193,0.5);
+    transition:0.4s;
+}
+.album:hover{
+    transform:translateY(-15px) rotateY(10deg);
+}
+
+.album img{
+    width:100%;
+    border-radius:20px;
+}
+
+/* SONG LIST */
+.song-list{
+    max-width:500px;
+    margin:30px auto;
+}
+
+.song{
+    background:white;
+    padding:15px;
+    margin:10px 0;
+    border-radius:20px;
+    box-shadow:0 10px 20px rgba(255,182,193,0.4);
+    transition:0.3s;
+}
+.song:hover{
+    transform:scale(1.05);
+    background:#ffe6f0;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:30px;
+    margin-top:80px;
+    background:#fff0f5;
+    font-weight:600;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Floating hearts JS will create hearts -->
+
+<header>
+    <h1>Laufey</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#album">Album</a>
+        <a href="#songs">Songs</a>
+    </nav>
+</header>
+
+<div class="main-card">
+
+    <div class="hero">
+        <img src="laufey'.jpg">
+        <div class="hero-text">
+            <h2>Dreamy Jazz Princess 💗</h2>
+            <p>Laufey is a singer, songwriter, and multi-instrumentalist blending jazz, classical, and pop into timeless romantic melodies.</p>
+            <a href="#album" class="button">Listen Now ✨</a>
+        </div>
+    </div>
+
+    <div class="section" id="about">
+        <h2>About Laufey</h2>
+        <div class="about">
+            <img src="laufii.jpg">
+            <p style="max-width:500px;">
+                Growing up between Iceland and the U.S., Laufey was surrounded by classical music. 
+                Inspired by jazz legends and vintage Hollywood romance, she creates music that feels soft, intimate, and magical.
+            </p>
+        </div>
+    </div>
+
+    <div class="section" id="album">
+        <h2>Bewitched</h2>
+        <div class="album-box">
+            <div class="album">
+                <img src="laufey.webp">
+                <h3>Bewitched (2023)</h3>
+                <p>A romantic, dreamy jazz-pop masterpiece.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="section" id="songs">
+        <h2>Popular Songs</h2>
+        <div class="song-list">
+            <div class="song">From The Start 💕</div>
+            <div class="song">Valentine 💌</div>
+            <div class="song">Bewitched ✨</div>
+            <div class="song">Falling Behind 🎀</div>
+            <div class="song">Promise 🌸</div>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    ✨ Coded with love for Laufey fans ✨
+</footer>
+
+<script>
+/* Floating Hearts Generator */
+function createHeart(){
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "💗";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = Math.random() * 20 + 15 + "px";
+    heart.style.animationDuration = Math.random() * 3 + 5 + "s";
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    },8000);
+}
+
+setInterval(createHeart,400);
+</script>
+
+</body>
+</html>
